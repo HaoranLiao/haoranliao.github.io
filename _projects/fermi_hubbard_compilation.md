@@ -2,7 +2,7 @@
 layout: page
 title: Optimal 1D Fermi-Hubbard Compilation
 description: Novel pair-interleaved ordering that is optimal on heavy-hex topology and optimal for 1D FH + spin-flip terms on arbitrary topology
-img: assets/img/milky2.jpeg
+img: assets/img/transmon.jpg
 importance: 0.5
 category: talk
 slides_drive_id: 1cJV5A0N66-it53zYaqxuqaMQpoAvEuR-
