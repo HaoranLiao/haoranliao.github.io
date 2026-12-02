@@ -8,11 +8,11 @@ category: talk
 slides_drive_id: 1cJV5A0N66-it53zYaqxuqaMQpoAvEuR-
 ---
 
-As part of our work on digital Fermi-Hubbard simulation, I designed and co-implemented the pair-interleaved fermion-to-qubit ordering and its fSWAP network. [Paper](https://arxiv.org/abs/2605.04025)
+As part of our work on 1D Fermi-Hubbard quantum simulation \[[Paper](https://arxiv.org/abs/2605.04025)\], I came up with and implemented the new *pair-interleaved* fermion-to-qubit ordering and its fSWAP network for Jordan-Wigner transformation.
 
-This compilation enabled a record-depth digital Fermi-Hubbard simulation on quantum hardware, reaching a two-qubit depth of 452 on 62 qubits, and let us scale to 120 qubits. We observed spin-charge separation across coupling regimes in quantitative agreement with tensor-network simulations. [CV]({{ '/curriculum_vitae/#experience' | relative_url }})
+This compilation enabled a record-depth digital 1D Fermi-Hubbard simulation on quantum hardware, reaching a two-qubit depth of 452 on 62 qubits, and let us scale to 120 qubits. We observed spin-charge separation across coupling regimes in quantitative agreement with tensor-network simulations.
 
-For 60 sites and 10 second-order Trotter steps, pair interleaving reduces two-qubit depth by 37% and the CZ gate count by 28% compared with conventional interleaving.
+Pair interleaving ordering significantly reduces two-qubit depth and count compared with previously known interleaving ordering and block ordering on heavy-hex topology, and also open up the possibility of efficiently simulating additional spin-flip terms on arbitrary topology.
 
 {% if page.slides_drive_id %}
 <iframe
