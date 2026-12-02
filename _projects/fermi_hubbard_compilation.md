@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Optimal 1D Fermi-Hubbard Compilation
-description: Novel pair-interleaved ordering that is optimal on heavy-hex topology and optimal for 1D FH + spin-flip terms on arbitrary topology
+description: Novel pair-interleaved ordering with its fSWAP network for Jordan-Wigner transformation
 img: assets/img/transmon.jpg
 importance: 0.5
 category: talk
