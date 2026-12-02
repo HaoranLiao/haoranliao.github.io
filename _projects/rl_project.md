@@ -4,7 +4,7 @@ title: Learn Reward Functions
 description: CS 285 final project <br> Random Expert Distillation for reinforcement learning
 img: assets/img/data2.jpeg
 importance: 3
-category: data & cs
+category: ML
 ---
 
 <a href="https://github.com/HaoranLiao/cs285_project">Source Code</a><br>

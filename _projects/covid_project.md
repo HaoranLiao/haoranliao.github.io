@@ -4,7 +4,8 @@ title: COVID-19 Forecast
 description: DATA 200 graduate project <br> US weekly COVID-19 forecast with engineered features
 img: assets/img/data2.jpeg
 importance: 2
-category: data & cs
+category: ML
+listed: false
 ---
 
 <a href="https://drive.google.com/file/d/1wpWON0dwaVlqmlYPqJD7YxrNC25m9Yyr/view?usp=sharing">Analysis Source Code Notebook (Colab)</a><br>

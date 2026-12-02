@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 1D Fermi-Hubbard Compilation
+title: Optimal 1D Fermi-Hubbard Compilation
 description: Pair-interleaved ordering on heavy-hex topology
 img: assets/img/milky2.jpeg
 importance: 0.5
