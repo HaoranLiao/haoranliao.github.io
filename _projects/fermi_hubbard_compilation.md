@@ -3,8 +3,8 @@ layout: page
 title: 1D Fermi-Hubbard Compilation
 description: Pair-interleaved ordering on heavy-hex topology
 img: assets/img/milky2.jpeg
-importance: 0
-category: physics
+importance: 0.5
+category: talk
 slides_drive_id: 1cJV5A0N66-it53zYaqxuqaMQpoAvEuR-
 ---
 
