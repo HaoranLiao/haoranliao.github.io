@@ -10,7 +10,7 @@ slides_drive_id: 1cJV5A0N66-it53zYaqxuqaMQpoAvEuR-
 
 As part of our work on [1D Fermi-Hubbard quantum simulation](https://arxiv.org/abs/2605.04025), I came up with and implemented the new *pair-interleaved* fermion-to-qubit ordering and its fSWAP network for Jordan-Wigner transformation.
 
-This compilation enabled a record-depth digital 1D Fermi-Hubbard simulation on quantum hardware, reaching 90 first-order Trotter steps (45 second-order Trotter steps) on 62 qubits, and let us scale to 120 qubits. We observed spin-charge separation across coupling regimes in quantitative agreement with tensor-network simulations.
+On quantum hardware, we reached 90 first-order Trotter steps (45 second-order Trotter steps) on 62 qubits in our record-depth digital 1D Fermi-Hubbard simulation, whose efficient compilation also let us scale to 120 qubits. We observed spin-charge separation across coupling regimes in quantitative agreement with tensor-network simulations.
 
 Pair interleaving ordering significantly reduces two-qubit depth and count compared with previously known interleaving ordering and block ordering on heavy-hex topology, and also open up the possibility of efficiently simulating additional spin-flip terms on arbitrary topology.
 
