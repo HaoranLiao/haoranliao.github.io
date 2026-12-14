@@ -22,16 +22,6 @@ Organize your courses by years, topics, or universities, however you like! -->
  
 ---
 
-#### Education
-
-* Ph.D. Physics, University of California, Berkeley
-<br> Supervisor: K. Birgitta Whaley
-<br> Co-advisor: Irfan Siddiqi
-<!--<br> Dissertation: Interplay between quantum computation and machine learning-->
-* B.Sc. Honours Mathematics and Physics, McGill University <!--, Montr&#233;al, Qu&#233;bec-->
-
----
-
 #### Experience
 * Senior Research Scientist, Q-CTRL
 <br> 01/2024&thinsp;&mdash;&thinsp;Present &nbsp;Los Angeles, United States
@@ -44,7 +34,7 @@ Organize your courses by years, topics, or universities, however you like! -->
 * Research Intern, IBM Quantum
 <br> 02/2023&thinsp;&mdash;&thinsp;08/2023 &nbsp;New York, United States
   * Quantum error mitigation and suppression
-    * Developed ML-based quantum error mitigation that greatly reduces the cost of traditional methods without sacrificing accuracy on classically intractable circuits, including VQE and tomography-like experiments. (<a href="https://www.nature.com/articles/s42256-024-00927-2">Nat. Mach. Intell. 2024</a>, NeurIPS AI4Science 2023)
+    * Developed ML-based quantum error mitigation that greatly reduces the cost of traditional methods without sacrificing accuracy on classically intractable circuits, including VQE and tomography-like experiments. (<a href="https://www.nature.com/articles/s42256-024-00927-2">Nat. Mach. Intell. 2024</a>)
     * Designed staggered dynamical decoupling and context-aware compilation absorbing transmon crosstalk into the Hamiltonian in many-body simulations. (<a href="https://ieeexplore.ieee.org/abstract/document/10609605">ISCA 2024</a>)
   * Quantum error characterization
     * Pauli channel estimation via error-mitigated entanglement-enhanced benchmarking, exponentially reducing sampling cost vs. cycle benchmarking. ([Nat. Commun. 2024](https://www.nature.com/articles/s41467-026-75553-0))
@@ -57,6 +47,16 @@ Organize your courses by years, topics, or universities, however you like! -->
     * Proved via concentration of measure that the practical adversarial robustness of quantum classifiers decreases only mildly polynomially in the number of qubits, not exponentially as previously believed. (<a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.103.042427">Phys. Rev. A 2021</a>)
     * Studied decoherence in tensor network QML models and their connection to Bayesian networks; showed noisy ancillas help mitigate decoherence. (<a href="https://link.springer.com/article/10.1007/s42484-022-00095-9">Quantum Mach. Intell. 2023</a>)
     * Collaborated on showing tensor networks with boundary-law entanglement suit classifying data with similar mutual information scaling. (<a href="https://iopscience.iop.org/article/10.1088/2632-2153/ac44a9/meta">Mach. Learn.: Sci. Technol. 2021</a>)
+
+---
+
+#### Education
+
+* Ph.D. Physics, University of California, Berkeley
+<br> Supervisor: K. Birgitta Whaley
+<br> Co-advisor: Irfan Siddiqi
+<!--<br> Dissertation: Interplay between quantum computation and machine learning-->
+* B.Sc. Honours Mathematics and Physics, McGill University <!--, Montr&#233;al, Qu&#233;bec-->
 
 ---
 
