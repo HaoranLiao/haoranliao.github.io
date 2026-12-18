@@ -23,7 +23,7 @@ Organize your courses by years, topics, or universities, however you like! -->
 ---
 
 #### Experience
-* Senior Research Scientist, Q-CTRL
+* Staff Research Scientist, Q-CTRL
 <br> 01/2024&thinsp;&mdash;&thinsp;Present &nbsp;Los Angeles, United States
   * QEC
     * [Scited 80+ times, including by Craig Gidney](https://scirate.com/arxiv/2611.22035): Initiated and led the first experimental demonstration of magic state cultivation with lattice-surgery escape from a color code into a surface code on superconducting hardware. Extended and completed the alternative grafting-escape protocol by incorporating a switch to a matchable grafted code. Achieved record surface-code magic-state fidelity (>99%) and record-low logical error rate per memory cycle (0.14%). ([arXiv 2026, PRXQ under review](https://arxiv.org/abs/2611.22035))
