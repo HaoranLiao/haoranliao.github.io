@@ -3,9 +3,8 @@ layout: page
 title: Learn Reward Functions
 description: CS 285 final project <br> Random Expert Distillation for reinforcement learning
 img: assets/img/data2.jpeg
-importance: 3
-category: ML
-listed: false
+importance: 4
+category: fun
 ---
 
 <a href="https://github.com/HaoranLiao/cs285_project">Source Code</a><br>

@@ -3,9 +3,8 @@ layout: page
 title:  Fast Radio Bursts
 description: Search for extragalactic signals with the CHIME telescope
 img: assets/img/milky2.jpeg
-importance: 1
-category: physics
-listed: false
+importance: 2
+category: fun
 ---
 
 Fast radio bursts (FRBs) are rapid and bright radio transients that appear to come from extragalactic origins. The nature of FRBs is still a mystery. The leading theories suggest that FRBs come from incredibly volatile cosmic events, such as material being ejected from supermassive black holes, the explosions of superluminous supernovae, or rotating young magnetars.

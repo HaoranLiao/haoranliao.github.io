@@ -5,7 +5,7 @@ permalink: /projects/
 description: Slides and blurbs on my papers
 nav: true
 nav_order: 2
-display_categories: [physics, ML]
+display_categories: [physics, fun, ML]
 horizontal: false
 ---
 
