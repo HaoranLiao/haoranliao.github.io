@@ -4,6 +4,10 @@
 
 `al-folio` v1.x is a **thin Jekyll starter, not a theme**. This repo owns starter wiring, example content, docs, and cross-plugin tests. All runtime — layouts, includes, Sass, Liquid tags, filters, feature JS — lives in versioned gems published under [`al-org-dev`](https://github.com/al-org-dev).
 
+## Publishing this website
+
+For requested website changes, commit only the relevant files and push to `origin/master` unless the user asks otherwise. Wait for deployment and verify the affected pages on [haoran-liao.com](https://haoran-liao.com/) before reporting success.
+
 ## Route your change
 
 Find your change on the left; edit only what is on the right.
