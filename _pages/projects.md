@@ -5,12 +5,13 @@ permalink: /projects/
 description: Slides and blurbs on my papers
 nav: true
 nav_order: 2
-display_categories: [physics, fun, ML]
+display_categories: [quantum, fun, ML]
 horizontal: false
 ---
 
-<!-- pages/projects.md -->
+<!-- Keep the former section links #talk and #physics working. -->
 <div class="projects" id="talk">
+<span id="physics"></span>
 {% assign listed_projects = site.projects | where_exp: "project", "project.listed != false" %}
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized projects -->

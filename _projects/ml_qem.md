@@ -4,7 +4,7 @@ title: ML for Quantum Error Mitigation
 description: Efficient and scalable QEM using machine learning
 img: assets/img/transmon.jpg
 importance: 2
-category: physics
+category: quantum
 ---
 
 Published in <a href="https://www.nature.com/articles/s42256-024-00927-2">Nature Machine Intelligence</a>, our paper investigates the practical utility of machine learning for quantum error mitigation (ML-QEM) which primarily has the advantage of being arguably the most efficient QEM method at runtime---we ask the following questions: <br>

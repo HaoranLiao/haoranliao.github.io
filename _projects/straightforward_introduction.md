@@ -4,7 +4,7 @@ title: Supercon­ducting Qubit Control
 description: Full device physics derivations
 img: assets/img/transmon.jpg
 importance: 0
-category: physics
+category: quantum
 ---
 
 For anyone without a background in superconducting device physics who’s curious to learn, here’s a straightforward introduction to superconducting qubit control to get you started!

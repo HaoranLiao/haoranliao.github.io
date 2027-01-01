@@ -4,7 +4,7 @@ title: Optimal 1D Fermi-Hubbard Compilation
 description: Novel pair-interleaved ordering with its fSWAP network under Jordan-Wigner transformation
 img: assets/img/transmon.jpg
 importance: 0.5
-category: physics
+category: quantum
 slides_drive_id: 1cJV5A0N66-it53zYaqxuqaMQpoAvEuR-
 ---
 
