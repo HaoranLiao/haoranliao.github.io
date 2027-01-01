@@ -4,7 +4,7 @@ title: ML for Quantum Error Correction
 description: RNN-based protocol for ancilla-free QEC on transmons
 img: assets/img/transmon.jpg
 importance: 4
-category: talk
+category: physics
 ---
 
 We were invited to talk about our paper <a href="https://iopscience.iop.org/article/10.1088/1367-2630/ac66f9/pdf">*Machine Learning for Continuous Quantum Error Correction on Superconducting Qubits*</a> at the biweekly colloquium of <a href="https://quantumsystemsaccelerator.org/">Quantum Systems Accelerator</a> in January 2022. Also check us out at the <a href="https://meetings.aps.org/Meeting/MAR22/Session/T40.13">2022 American Physical Society (APS) March Meeting</a>.
