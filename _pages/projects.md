@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Short descriptions with slides on my papers
+description: Slides and blurbs on my papers
 nav: true
 nav_order: 2
 display_categories: [physics, ML]
