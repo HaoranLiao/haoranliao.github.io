@@ -5,6 +5,7 @@ description: CS 285 final project <br> Random Expert Distillation for reinforcem
 img: assets/img/data2.jpeg
 importance: 3
 category: ML
+listed: false
 ---
 
 <a href="https://github.com/HaoranLiao/cs285_project">Source Code</a><br>
